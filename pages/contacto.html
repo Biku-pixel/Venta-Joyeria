@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/assets/img/icono_circular_64.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/global.css">
+    <link rel="stylesheet" href="/assets/css/contacto.css">
+    <link rel="stylesheet" href="/assets/css/inicio.css">
+    <title>Contacto - D Joys</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="section fade-in contacto-header">
+        <div class="container container-jr">
+            <h1 class="title">D JOYS</h1>
+            <p class="subtitle">Detalles que transforman en recuerdos</p>
+        </div>
+    </header>
+
+    <!-- NAV -->
+    <nav class="contacto-nav">
+        <div class="container flex-between">
+            <a href="../index.html" class="btn">Productos</a>
+            <a href="/pages/nosotro.html" class="btn">Nosotros</a>
+            <a href="/pages/contacto.html" class="btn">Contacto</a>
+        </div>
+    </nav>
+
+    <div class="container contacto-container">
+
+        <!-- HERO -->
+        <div class="hero-section contacto-hero fade-in">
+            <h2>Contáctanos</h2>
+            <p>
+                Estamos aquí para ayudarte a encontrar la pieza perfecta o resolver cualquier duda.
+                Nuestro equipo está listo para brindarte atención personalizada.
+            </p>
+        </div>
+
+        <!-- GRID -->
+        <div class="contact-grid">
+
+            <!-- FORMULARIO -->
+            <div class="contact-form card-glass">
+                <h3>Envíanos un Mensaje</h3>
+
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label>Nombre Completo *</label>
+                        <input type="text" id="nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Teléfono / WhatsApp</label>
+                        <input type="tel" id="telefono">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Asunto *</label>
+                        <select id="asunto" required>
+                            <option value="">Selecciona un asunto</option>
+                            <option value="consulta">Consulta de producto</option>
+                            <option value="pedido">Seguimiento de pedido</option>
+                            <option value="personalizado">Diseño personalizado</option>
+                            <option value="reparacion">Reparación de joya</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Mensaje *</label>
+                        <textarea id="mensaje" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+
+                    <div class="success-message" id="successMsg">
+                        <h4>✅ ¡Mensaje Enviado!</h4>
+                        <p>Gracias por contactarnos. Te responderemos pronto.</p>
+                    </div>
+                </form>
+            </div>
+
+            <!-- INFO -->
+            <div class="contact-info card-glass">
+                <h3>Información de Contacto</h3>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <h4>Dirección</h4>
+                    <p>Av. Larco 1234, Miraflores<br>Lima, Perú</p>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <h4>WhatsApp</h4>
+                    <p><a href="https://wa.me/51975047911" target="_blank">+51 975 047 990</a></p>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                    <h4>Teléfono</h4>
+                    <p><a href="tel:+51975047990">+51 1 456 7890</a></p>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <h4>Email</h4>
+                    <p>
+                        <a href="mailto:ventas@eleganciadorada.com">ventas@eleganciadorada.com</a><br>
+                        <a href="mailto:atencion@eleganciadorada.com">atencion@eleganciadorada.com</a>
+                    </p>
+                </div>
+
+                <h4 class="social-title">Síguenos en Redes Sociales</h4>
+                <br>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" class="social-btn"><i
+                            class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-btn"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://tiktok.com" target="_blank" class="social-btn"><i
+                            class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- HORARIOS -->
+        <div class="hours-section fade-in">
+            <h3>Horarios de Atención</h3>
+            <div class="hours-grid">
+                <div class="hours-card highlight">
+                    <div class="hours-day">Lunes - Viernes</div>
+                    <div class="hours-time">9:00 AM - 8:00 PM</div>
+                </div>
+                <div class="hours-card">
+                    <div class="hours-day">Sábados</div>
+                    <div class="hours-time">10:00 AM - 6:00 PM</div>
+                </div>
+                <div class="hours-card">
+                    <div class="hours-day">Domingos</div>
+                    <div class="hours-time">10:00 AM - 2:00 PM</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAPA -->
+        <div class="map-section fade-in">
+            <h3>Encuéntranos Aquí</h3>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?..."></iframe>
+            </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="faq-section fade-in">
+            <h3><i class="fa-solid fa-circle-question"></i> Preguntas Frecuentes</h3>
+
+            <div class="faq-item">
+                <div class="faq-question">¿Hacen envíos a todo el Perú?<span class="faq-icon">▼</span></div>
+                <div class="faq-answer">Sí, realizamos envíos a todo el Perú...</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">¿Las joyas tienen garantía?<span class="faq-icon">▼</span></div>
+                <div class="faq-answer">Todas nuestras piezas tienen garantía...</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">¿Puedo solicitar un diseño personalizado?<span class="faq-icon">▼</span></div>
+                <div class="faq-answer">¡Por supuesto! Somos especialistas...</div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>D Joys - Detalles que transforman en recuerdos</p>
+        <p><i class="fa-solid fa-location-dot"></i> Lima, Perú | <i class="fa-solid fa-phone"></i> +51 987 654 321</p>
+    </footer>
+
+    <script>
+        // FAQ: abrir/cerrar respuestas
+        document.querySelectorAll('.faq-item').forEach(item => {
+            const question = item.querySelector('.faq-question');
+            const answer = item.querySelector('.faq-answer');
+            const icon = item.querySelector('.faq-icon');
+
+            question.addEventListener('click', () => {
+
+                // Cerrar si está abierto
+                if (item.classList.contains('active')) {
+                    item.classList.remove('active');
+                    answer.style.maxHeight = null;
+                    icon.style.transform = "rotate(0deg)";
+                    return;
+                }
+
+                // Cerrar todos los demás FAQ
+                document.querySelectorAll('.faq-item').forEach(i => {
+                    i.classList.remove('active');
+                    i.querySelector('.faq-answer').style.maxHeight = null;
+                    i.querySelector('.faq-icon').style.transform = "rotate(0deg)";
+                });
+
+                // Abrir este
+                item.classList.add('active');
+                answer.style.maxHeight = answer.scrollHeight + "px";
+                icon.style.transform = "rotate(180deg)";
+            });
+        });
+
+    </script>
+    <script src="/js/contacto.js"></script>
+</body>
+
+</html>

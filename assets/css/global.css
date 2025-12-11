@@ -1,0 +1,237 @@
+/* ============================
+   RESET + VARIABLES GLOBALES
+============================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Paleta minimalista elegante */
+    --bg-dark: #121212;
+    --bg-card: #1e1e1e;
+    --bg-light: #f4f4f4;
+
+    --text-main: #eaeaea;
+    --text-soft: #bcbcbc;
+    --text-dark: #222;
+
+    --primary: #c7a75b;
+    /* dorado suave */
+    --primary-dark: #b18d45;
+
+    --border: #2d2d2d;
+
+    /* Estética global */
+    --radius: 12px;
+    --shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    --transition: .3s ease;
+    --max-width: 1200px;
+
+    --font-main: 'Poppins', sans-serif;
+}
+
+body {
+    background: var(--bg-dark);
+    color: var(--text-main);
+    font-family: var(--font-main);
+    line-height: 1.5;
+}
+
+/* ============================
+   CONTENEDORES GENERALES
+============================ */
+.container {
+    width: 90%;
+    max-width: var(--max-width);
+    margin: auto;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+/* ============================
+   UTILIDADES (reutilizables)
+============================ */
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.mt-2 {
+    margin-top: 20px;
+}
+
+.mt-3 {
+    margin-top: 30px;
+}
+
+.mb-2 {
+    margin-bottom: 20px;
+}
+
+.mb-3 {
+    margin-bottom: 30px;
+}
+
+/* ============================
+   TIPOGRAFÍA GLOBAL
+============================ */
+.title {
+    font-size: 2.4rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    text-align: center;
+    color: var(--text-soft);
+}
+
+/* ============================
+   NAVBAR
+============================ */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 0;
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ============================
+   BOTONES REUTILIZABLES
+============================ */
+.btn {
+    padding: 12px 24px;
+    border-radius: var(--radius);
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition);
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+}
+
+/* ============================
+   CARDS GENERALES
+============================ */
+.card {
+    background: var(--bg-card);
+    padding: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    transition: var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+/* ============================
+   FORMULARIOS
+============================ */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    margin-bottom: 6px;
+    color: var(--text-soft);
+}
+
+.input-group input,
+.input-group textarea {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 14px;
+    border-radius: var(--radius);
+    color: var(--text-main);
+}
+
+/* ============================
+   FOOTER
+============================ */
+footer {
+    padding: 40px 0;
+    text-align: center;
+    background: #0f0f0f;
+}
+
+footer p {
+    color: var(--text-soft);
+    margin-top: 15px;
+}
+
+/* Redes en footer */
+.social-links a {
+    color: var(--primary);
+    font-size: 25px;
+    margin: 0 10px;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    opacity: .7;
+}
+
+/* ============================
+   IMÁGENES
+============================ */
+.img-round {
+    width: 100%;
+    max-width: 220px;
+    border-radius: 50%;
+}
+
+/* ============================
+   ANIMACIONES GLOBALES
+============================ */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1.2s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}

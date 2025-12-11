@@ -1,0 +1,52 @@
+/* ============================
+   SECCIÓN IMAGEN INICIO
+============================ */
+.cont-img {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+/* ============================
+   PARRALAX
+============================ */
+.parralax {
+    background-image: url('/assets/img/background-home.jpeg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    padding: 180px 0;
+}
+
+.parralax h2 {
+    font-family:Arial, Helvetica, sans-serif;
+    color: black;
+    font-size: 3rem;
+    text-align: center;
+}
+
+/* ============================
+   VALORES CARDS
+============================ */
+.value-card i {
+    font-size: 3rem;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.value-card p {
+    color: var(--text-soft);
+}
+
+/* ============================
+   EQUIPO
+============================ */
+.team-card img {
+    width: 140px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.container-jr{
+    margin-top: 2.5rem;
+}

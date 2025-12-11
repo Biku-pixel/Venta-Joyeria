@@ -1,0 +1,298 @@
+/* ===== Hero Section ===== */
+.hero-section {
+    text-align: center;
+    padding: 120px 20px 60px;
+}
+
+.hero-section h2 {
+    font-size: 2.2rem;
+    color: var(--primary);
+}
+
+.hero-section p {
+    max-width: 700px;
+    margin: 15px auto;
+    color: var(--text-soft);
+    font-size: 1.1rem;
+}
+
+
+/* ===== Grid General ===== */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 40px 0;
+}
+
+@media (max-width: 850px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =============================
+   FORMULARIO
+   ============================= */
+.contact-form {
+    background: var(--bg-card);
+    padding: 35px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+}
+
+.contact-form h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--text-soft);
+    font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: #151515;
+    color: var(--text-main);
+    transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 4px rgba(199, 167, 91, 0.4);
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Botón enviar */
+.btn-enviar {
+    width: 100%;
+    padding: 14px;
+    background: var(--primary);
+    border: none;
+    border-radius: var(--radius);
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    color: #fff;
+    transition: var(--transition);
+}
+
+.btn-enviar:hover {
+    background: var(--primary-dark);
+}
+
+/* Mensaje de éxito */
+.success-message {
+    margin-top: 18px;
+    padding: 18px;
+    background: #113b11;
+    border-left: 4px solid #2ecc71;
+    border-radius: var(--radius);
+    display: none;
+}
+
+.success-message h4 {
+    color: #2ecc71;
+    margin-bottom: 5px;
+}
+
+
+/* =============================
+   INFORMACIÓN DE CONTACTO
+   ============================= */
+.contact-info {
+    background: var(--bg-card);
+    padding: 35px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+
+.contact-info h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.info-item {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.info-icon {
+    font-size: 1.8rem;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.contact-info a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    opacity: 0.8;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.social-btn {
+    font-size: 1.4rem;
+    color: var(--primary);
+    transition: var(--transition);
+}
+
+.social-btn:hover {
+    transform: scale(1.1);
+    opacity: .8;
+}
+
+
+/* =============================
+   HORARIOS
+   ============================= */
+.hours-section {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.hours-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.hours-card {
+    padding: 20px;
+    border-radius: var(--radius);
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.hours-card:hover {
+    transform: translateY(-4px);
+}
+
+.hours-card.highlight {
+    background: #2a2212;
+    border-color: var(--primary);
+}
+
+.hours-day {
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.hours-time {
+    color: var(--text-soft);
+    margin-top: 5px;
+}
+
+
+/* =============================
+   MAPA
+   ============================= */
+.map-section {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.map-section h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.map-container {
+    width: 100%;
+    height: 350px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+/* =============================
+   PREGUNTAS FRECUENTES (FAQ)
+   ============================= */
+.faq-section {
+    margin-top: 70px;
+}
+
+.faq-section h3 {
+    color: var(--primary);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.faq-item {
+    background: var(--bg-card);
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    border: 1px solid var(--border);
+    transition: var(--transition);
+}
+
+.faq-item:hover {
+    border-color: var(--primary);
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    margin-top: 10px;
+    color: var(--text-soft);
+    transition: max-height .35s ease;
+}
+
+.faq-icon {
+    transition: var(--transition);
+}
+
+.faq-item.active {
+    border-color: var(--primary);
+}

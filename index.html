@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/global.css">
+    <link rel="stylesheet" href="/assets/css/inicio.css">
+    <link rel="icon" type="image/png" href="/assets/img/icono_circular_64.png">
+    <title>D Joys</title>
+</head>
+
+<body>
+    <header class="section fade-in">
+        <div class="container container-jr">
+            <h1 class="title">D JOYS</h1>
+            <p class="subtitle">Detalles que transforman en recuerdos</p>
+        </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="container flex-between">
+            <a href="index.html" class="btn">Productos</a>
+            <a href="pages/nosotro.html" class="btn">Nosotros</a>
+            <a href="pages/contacto.html" class="btn">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- PARRALAX -->
+    <section class="parralax">
+        <h2>Nuestra Colección Premium</h2>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <div class="container section">
+        <h2 class="title">Colección de Aretes Exclusivos</h2>
+
+        <div class="grid-3">
+         
+            <div class="card fade-in">
+                <img src="img/foto1.jpg" class="img-product" alt="Aretes de Flores">
+                <h3 class="product-name">Aretes de Flores</h3>
+                <p class="product-description">Arete de oro de 0.5 quilates. Diseño clásico.</p>
+                <p class="product-details">• Oro 5k<br>• Certificado de autenticidad</p>
+                <p class="product-price">S/ 10</p>
+                <button class="btn btn-primary" onclick="abrirModal('Aretes de Flores', 10)">Comprar Ahora</button>
+            </div>
+
+            <div class="card fade-in">
+                <img src="img/foto2.jpg" class="img-product" alt="Aretes Circulares">
+                <h3 class="product-name">Aretes Circulares</h3>
+                <p class="product-description">Hermoso arete de oro. Elegancia para cualquier ocasión.</p>
+                <p class="product-details">• Broche oro 5k<br>• Largo: 5cm</p>
+                <p class="product-price">S/ 6.99</p>
+                <button class="btn btn-primary" onclick="abrirModal('Aretes Circulares', 6.99)">Comprar Ahora</button>
+            </div>
+
+            <div class="card fade-in">
+                <img src="img/foto3.jpg" class="img-product" alt="Arete Lujo Dorado">
+                <h3 class="product-name">Arete Lujo Dorado</h3>
+                <p class="product-description">Arete suizo con movimiento automático.</p>
+                <p class="product-details">• Acero bañado en oro<br>• Movimiento automático</p>
+                <p class="product-price">S/ 6.99</p>
+                <button class="btn btn-primary" onclick="abrirModal('Arete Lujo Dorado', 6.99)">Comprar Ahora</button>
+            </div>
+
+            <div class="card fade-in">
+                <img src="img/foto4.jpg" class="img-product" alt="Aretes de mariposa">
+                <h3 class="product-name">Aretes de mariposa</h3>
+                <p class="product-description">Exquisitos aretes de oro genuinas.</p>
+                <p class="product-details">• Oro 5k<br>• Cierre de seguridad</p>
+                <p class="product-price">S/ 8.99</p>
+                <button class="btn btn-primary" onclick="abrirModal('Aretes de mariposa', 8.99)">Comprar Ahora</button>
+            </div>
+
+            <div class="card fade-in">
+                <img src="img/foto5.jpg" class="img-product" alt="Arete de oro">
+                <h3 class="product-name">Arete de oro</h3>
+                <p class="product-description">Arete de oro amarillo con diseño artesanal.</p>
+                <p class="product-details">• Oro 3k<br>• Diseño artesanal</p>
+                <p class="product-price">S/ 8.99</p>
+                <button class="btn btn-primary" onclick="abrirModal('Arete de oro', 8.99)">Comprar Ahora</button>
+            </div>
+
+            <div class="card fade-in">
+                <img src="img/foto6.jpg" class="img-product" alt="Arete personalizado">
+                <h3 class="product-name">Arete de flores personalizado</h3>
+                <p class="product-description">Set con zafiros naturales.</p>
+                <p class="product-details">• Zafiros naturales<br>• Estuche de lujo</p>
+                <p class="product-price">S/ 10.99</p>
+                <button class="btn btn-primary" onclick="abrirModal('Arete de flores personalizado', 10.99)">Comprar Ahora</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>D JOYS - Detalles que transforman en recuerdos</p>
+        <p>
+            <i class="fa-solid fa-location-dot"></i> Lima, Perú |
+            <i class="fa-solid fa-phone"></i> numero |
+            <i class="fa-solid fa-envelope"></i> correo
+        </p>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>

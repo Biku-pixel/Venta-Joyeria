@@ -1,0 +1,101 @@
+/* ============================
+   SECCIÓN HISTORIA
+============================ */
+.container-nosotros {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    padding: 40px;
+    gap: 40px;
+}
+
+.container-nosotros h2 {
+    font-size: 2.3rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.container-nosotros p {
+    color: var(--text-soft);
+    line-height: 1.7;
+    font-size: 1.1rem;
+}
+
+/* ============================
+   TITULO DE SECCIONES (NUEVO)
+============================ */
+.section-title {
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+    margin: 70px 0 20px;
+    color: var(--text-main);
+}
+
+/* ============================
+   MISIÓN / VISIÓN / VALORES
+============================ */
+.mvv-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.mvv-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 28px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.mvv-box:hover {
+    transform: translateY(-4px);
+}
+
+.mvv-box h3,
+.mvv-box h4 {
+    margin-bottom: 10px;
+    color: var(--primary);
+    font-size: 1.3rem;
+}
+
+.mvv-box p {
+    color: var(--text-soft);
+    line-height: 1.7;
+}
+
+/* ============================
+   EQUIPO
+============================ */
+.team-role {
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+/* ============================
+   TIMELINE / CERTIFICACIONES
+============================ */
+.timeline-item {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-left: 3px solid var(--primary);
+    padding-left: 25px;
+    margin-top: 27px;
+    margin-left: 30px;
+}
+
+.timeline-item p {
+    color: var(--text-soft);
+    line-height: 1.6;
+    font-size: 1rem;
+}
+.certificaciones-section{
+    margin-bottom: 60px;
+}
